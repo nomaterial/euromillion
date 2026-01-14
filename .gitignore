@@ -21,6 +21,7 @@ data/
 # Résultats générés
 results_analysis.txt
 *.txt
+!requirements.txt
 
 # IDE
 .vscode/
