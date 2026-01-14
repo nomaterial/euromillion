@@ -1,0 +1,39 @@
+# Environnement virtuel
+venv/
+env/
+ENV/
+.venv
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Fichiers de données
+*.csv
+*.xlsx
+*.xls
+datasets/
+data/
+
+# Résultats générés
+results_analysis.txt
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle
+.kaggle/
+
+
